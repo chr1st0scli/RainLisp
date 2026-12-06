@@ -2,6 +2,7 @@
 ![badge](https://img.shields.io/endpoint?url=https://gist.githubusercontent.com/chr1st0scli/3ad6a6f6575320603cc8edf6171b42e8/raw/code-coverage.json)
 ![nuget](https://img.shields.io/nuget/vpre/RainLisp?color=blue)
 ![License](https://img.shields.io/github/license/chr1st0scli/rainlisp)
+![handmade](https://img.shields.io/badge/Handmade%20with%20love-8A2BE2?logo=githubsponsors)
 
 RainLisp is a programming language, belonging to the LISP family of languages, with many similarities to Scheme. It is implemented entirely in C# and therefore brought to the .NET ecosystem.
 
